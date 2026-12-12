@@ -7,7 +7,7 @@ https://www.figma.com/proto/WIOAYUjcFO2w6PHygRwCEn/%EB%B0%80%EB%9D%BC-%ED%99%94%
 
 ## 사용한 Tool
 
-### 1. ChatGPT 6.3 Sol 
+### 1. ChatGPT 6.2 Sol 
 
 ### 2. Canva (이미지 생성 프롬프트)
 
